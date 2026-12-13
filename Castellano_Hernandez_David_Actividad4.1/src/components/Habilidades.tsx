@@ -1,14 +1,20 @@
 function Habilidades() {
+  const habilidades: string[] = [
+    "Lenguajes de programación: Java, JavaScript, Python, Kotlin, TypeScript, HTML y CSS.",
+    "Bases de datos: MySQL, SQL, MongoDB, PostgreSQL.",
+    "Herramientas de desarrollo: IntelliJ IDEA, Visual Studio Code, Android Studio.",
+    "Tecnologías y frameworks: React, Springboot, Supabase.",
+    "Otros conocimientos: Control de versiones con Git y GitHub, metodologías ágiles, pruebas unitarias y depuración de código.",
+  ];
+
   return (
     <section>
       <h2>Habilidades técnicas</h2>
 
       <ul>
-        <li>Lenguajes de programación: Java, JavaScript, Python, Kotlin, TypeScript, HTML y CSS.</li>
-        <li>Bases de datos: MySQL.</li>
-        <li>Herramientas de desarrollo: IntelliJ IDEA, Visual Studio Code, Android Studio.</li>
-        <li>Tecnologías y frameworks: React, Springboot, Supabase.</li>
-        <li>Otros conocimientos: .</li>
+        {habilidades.map((habilidad) => (
+          <li key={habilidad}>{habilidad}</li>
+        ))}
       </ul>
     </section>
   );

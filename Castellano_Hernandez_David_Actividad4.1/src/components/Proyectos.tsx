@@ -1,15 +1,34 @@
+interface Proyecto {
+  nombre: string;
+  descripcion: string;
+  tecnologias: string;
+}
+
 function Proyectos() {
+  const proyectos: Proyecto[] = [
+    {
+      nombre: "Personajes Canarios",
+      descripcion: "Una aplicación web que muestra información sobre personajes históricos de Canarias, incluyendo biografías, imágenes y datos relevantes.",
+      tecnologias: "Springboot, React, MySQL, Supabase, TypeScript, HTML y CSS.",
+    },
+    {
+      nombre: "Portfolio Personal",
+      descripcion: "Un portfolio web para mostrar mi experiencia y proyectos.",
+      tecnologias: "HTML y CSS.",
+    },
+  ];
+
   return (
     <section>
       <h2>Proyectos realizados</h2>
 
-      <h3>Nombre del primer proyecto</h3>
-      <p>Escribe aquí una breve descripción del primer proyecto.</p>
-      <p>Tecnologías utilizadas: escribe aquí las tecnologías.</p>
-
-      <h3>Nombre del segundo proyecto</h3>
-      <p>Escribe aquí una breve descripción del segundo proyecto.</p>
-      <p>Tecnologías utilizadas: escribe aquí las tecnologías.</p>
+      {proyectos.map((proyecto) => (
+        <div key={proyecto.nombre}>
+          <h3>{proyecto.nombre}</h3>
+          <p>{proyecto.descripcion}</p>
+          <p>Tecnologías utilizadas: {proyecto.tecnologias}</p>
+        </div>
+      ))}
     </section>
   );
 }

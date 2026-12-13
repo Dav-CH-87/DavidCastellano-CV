@@ -3,14 +3,17 @@ function Formacion() {
     <section>
       <h2>Formación académica</h2>
 
-      <h3>Desarrollo de Aplicaciones Multiplataforma</h3>
-      <p>Actualmente cursando el ciclo formativo de grado superior.</p>
+      <h3>Ciclo Formativo de Grado Superior de Desarrollo de Aplicaciones Multiplataforma (DAM)</h3>
+      <p>IES LOMO DE LA HERRADURA</p>
+      <p>2025 - Presente</p>
 
-      <h3>Otros estudios</h3>
-      <p>Añade aquí otros estudios que hayas realizado.</p>
+      <h3>Bachillerato</h3>
+      <p>IES JOSÉ FRUGONI PÉREZ</p>
+      <p>2023 - 2025</p>
 
-      <h3>Cursos complementarios</h3>
-      <p>Añade aquí tus cursos o certificaciones, si tienes.</p>
+      <h3>Experiencia empresarial</h3>
+      <p>Lu(g)ar Gestión Cultural - ULPGC</p>
+      <p>2 Meses</p>
     </section>
   );
 }

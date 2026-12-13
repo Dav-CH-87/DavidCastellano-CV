@@ -1,8 +1,10 @@
 function Footer() {
+  const añoActual: number = new Date().getFullYear();
+
   return (
     <footer>
-      <p>David Castellano - 2026</p>
-      <p>Aplicación desarrollada con React</p>
+      <p>David Castellano - {añoActual}</p>
+      <p>Aplicación desarrollada con React y TypeScript</p>
     </footer>
   );
 }

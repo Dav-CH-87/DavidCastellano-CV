@@ -1,9 +1,16 @@
-function Header() {
+import foto from "../assets/DavidCastellano.jpg";
+
+interface HeaderProps {
+  nombre: string;
+  perfil: string;
+}
+
+function Header({ nombre, perfil }: HeaderProps) {
   return (
     <header>
-      <img src="/avatar.png" alt="Imagen de perfil" />
-      <h1>David Castellano</h1>
-      <p>Estudiante de Desarrollo de Aplicaciones Multiplataforma</p>
+      <img src={foto} alt="Fotografía de David Castellano" />
+      <h1>{nombre}</h1>
+      <p>{perfil}</p>
     </header>
   );
 }

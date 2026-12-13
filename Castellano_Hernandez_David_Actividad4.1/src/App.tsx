@@ -10,7 +10,10 @@ import "./App.css";
 function App() {
   return (
     <div>
-      <Header />
+      <Header 
+        nombre="David Castellano" 
+        perfil="Estudiante de Desarrollo de Aplicaciones Multiplataforma" 
+      />
       <SobreMi />
       <Formacion />
       <Habilidades />
