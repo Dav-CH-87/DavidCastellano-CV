@@ -1,0 +1,32 @@
+header {
+  background-color: #254b73;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+header img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+section {
+  background-color: white;
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+h2 {
+  color: #254b73;
+}
+
+footer {
+  background-color: #254b73;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
